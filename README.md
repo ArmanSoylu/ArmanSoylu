@@ -1,33 +1,23 @@
-<div align="center">
+# Arman Soylu
 
-# ✨ Arman Soylu ✨
+M.Sc. Computer Science student at Karlsruhe Institute of Technology (KIT). I build NLP and LLM systems, computer-vision models and agentic pipelines.
 
-![Game Development](https://img.shields.io/badge/Game_Development-555?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-555?style=flat-square)
-![Engineering Student](https://img.shields.io/badge/Engineering_Student-555?style=flat-square)
+Open to Werkstudent and HiWi positions in machine learning.
 
-</div>
+**Site with a live agent:** [armansoylu.me](https://armansoylu.me) · **CV:** [armansoylu.me/cv](https://armansoylu.me/cv)
 
-- 👋 Hi, I'm **Arman Soylu**
-- 👀 I'm interested in **Game Development** and **Machine Learning**
-- 🌱 I'm currently learning **Engineering**
-- 💞️ I'm looking to collaborate on **game making**
-- 📫 How to reach me: **armansoylu0@gmail.com**
+## What I am working on
 
----
+- **[AI Workspace](https://github.com/ArmanSoylu/AgenticProjects)** ([live](https://armansoylu.me)): my personal site with a Gemini function-calling agent behind it. FastAPI, ChromaDB memory and an MCP server, deployed scale-to-zero on Azure Container Apps.
+- **[Diffusion models from scratch](https://github.com/ArmanSoylu/Diffusion-models)**: a class-conditional DDPM in PyTorch. Work in progress.
 
-### 🛠️ Languages & Tools
+## Background
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+- M.Sc. Computer Science, KIT (2025 – present)
+- Machine Learning Intern, Digiole, Helsinki (2024 – 2025): LLM pipeline for market research and outreach, deployed on AWS
+- Machine Learning Intern, Ditas (2024): real-time object detection, spam filtering, an LLM-driven interview system
+- B.Sc. Computer Engineering, Kastamonu University (2019 – 2024)
 
----
+## Tools
 
-
+Python · PyTorch · TensorFlow · Hugging Face · scikit-learn · OpenCV · FastAPI · Docker · Azure · AWS
